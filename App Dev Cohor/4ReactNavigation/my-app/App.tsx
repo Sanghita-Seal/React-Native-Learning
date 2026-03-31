@@ -1,7 +1,7 @@
 import { NavigationContainer } from '@react-navigation/native';
 // import StackNavigator from './navigation/navigator/StackNavigator'
 // import MyTabs from './navigation/navigator/TabNavigator';
-import MyDrawer from './navigation/navigator/DrawerNavigator';
+import MyDrawer from './navigation/navigator/DrawerNAvigator';
 
 export default function App(){
   return (
