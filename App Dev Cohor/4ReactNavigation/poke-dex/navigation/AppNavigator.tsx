@@ -1,12 +1,12 @@
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import HomeScreen from "./screen/HomeScreen";
 
-const stack= createNativeStackNavigator();
+const Stack= createNativeStackNavigator();
 
 const AppNavigator= ()=>{
     return (
         <Stack.Navigator>
-            <StackActions.Screen name="Home" componet={HomeScreen
+            <Stack.Screen name="Home" component={HomeScreen} />
         </Stack.Navigator>
     )
 }
