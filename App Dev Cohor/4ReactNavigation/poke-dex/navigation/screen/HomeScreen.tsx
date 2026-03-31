@@ -94,7 +94,7 @@ const HomeScreen = () => {
           </View>
         ) : (
           <FlatList
-            data={displayList}
+            data={displayList.filter(item => item.url)}
             keyExtractor={(item) => item.name}
             renderItem={({ item }) => (
               <PokemonCard
